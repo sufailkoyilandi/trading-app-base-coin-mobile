@@ -20,11 +20,11 @@ A simulated trading application built using Django that allows users to practice
 
 \## Tech Stack
 
-Python, Django, Flutter, MySQL, Web3, Ganache
+Flutter,Dart
 
 
 
 \## Role
 
-Project Leader (July–December 2025)s
-
+Project member (July–December 2025)
+- Back-end developer
