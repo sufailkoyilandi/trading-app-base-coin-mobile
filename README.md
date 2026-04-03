@@ -20,7 +20,7 @@ A simulated trading application built using Django that allows users to practice
 
 ## Tech Stack
 
-Flutter,Dart
+Flutter, Dart, Html, C
 
 
 
