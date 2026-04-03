@@ -1,4 +1,4 @@
-\# Trading App with Base Coin
+# Trading App with Base Coin
 
 
 
@@ -6,25 +6,25 @@ A simulated trading application built using Django that allows users to practice
 
 
 
-\## Features
+## Features
 
-\- Buy/Sell simulation
+- Buy/Sell simulation
 
-\- Portfolio tracking
+- Portfolio tracking
 
-\- Admin dashboard
+- Admin dashboard
 
-\- API-based market data
+- API-based market data
 
 
 
-\## Tech Stack
+## Tech Stack
 
 Flutter,Dart
 
 
 
-\## Role
+## Role
 
 Project member (July–December 2025)
 - Back-end developer
